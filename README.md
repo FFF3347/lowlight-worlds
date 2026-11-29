@@ -31,6 +31,18 @@ Original game © 2026 Kevin Ngo. Released under the MIT License. The original li
 
 LOWLIGHT – WORLDS adds selectable environments, game modes and sound variations. Some worlds share the original flight physics and terrain engine; world-specific geometry is not fully implemented.
 
+## LOWLIGHT – Fan Projects
+
+Discover the other independent games built around the LOWLIGHT concept:
+
+| Project | Description | Repository |
+| --- | --- | --- |
+| **LOWLIGHT – WORLDS** | 13 themed flight environments and four game modes (this project). | [lowlight-worlds](https://github.com/FFF3347/lowlight-worlds) |
+| **LOWLIGHT – ASTEROID BELT 3D** | 3D asteroid-field flying, six sectors and generative music. | [LOWLIGHT-ASTEROID-BELT-3D](https://github.com/FFF3347/LOWLIGHT-ASTEROID-BELT-3D) |
+| **LOWLIGHT – SQUADRON: Mission Mars** | Arcade 3D space combat prototype, with lasers, enemies and a boss. | [SQUADRON-Mission-Mars](https://github.com/FFF3347/SQUADRON-Mission-Mars) |
+
+These are separate repositories developed as unofficial adaptations. They are not affiliated with or endorsed by the original author, Kevin Ngo. The original project and MIT license are credited above.
+
 ## Development
 
 - `main`: published stable game.
@@ -48,3 +60,14 @@ LOWLIGHT – WORLDS propose 13 univers et quatre modes de jeu dans un fichier HT
 **Commandes :** flèches (pilotage), espace (boost), M (son), P (pause), F (plein écran), Échap (menu).
 
 Ce projet est une adaptation de [LOWLIGHT, créé par Kevin Ngo](https://github.com/kevintngo/lowlight), distribué sous licence MIT. Le fichier d'origine est conservé dans `original/index.html`.
+
+## LOWLIGHT – Fan Projects
+
+Retrouvez les trois déclinaisons de LOWLIGHT :
+
+- **[LOWLIGHT – WORLDS](https://github.com/FFF3347/lowlight-worlds)** : 13 univers de vol et 4 modes de jeu (ce dépôt).
+- **[LOWLIGHT – ASTEROID BELT 3D](https://github.com/FFF3347/LOWLIGHT-ASTEROID-BELT-3D)** : pilotage spatial 3D, six secteurs et musique générative.
+- **[LOWLIGHT – SQUADRON : Mission Mars](https://github.com/FFF3347/SQUADRON-Mission-Mars)** : prototype de combat spatial arcade avec lasers, ennemis et boss.
+
+Ces projets sont des adaptations non officielles conservées dans des dépôts indépendants ; ils ne sont ni affiliés à Kevin Ngo ni approuvés par lui. Les crédits et la licence du jeu original sont conservés.
+
