@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added an Infinigen single-rock prototype for CANYON, with OBJ conversion, a standalone WebGL2 viewer, tests, generated previews and a published demo page. The game renderer is unchanged.
+
 ## 2.0.0 — 2026-11-29
 
 - Consolidated 13 selectable universes into LOWLIGHT – WORLDS.

@@ -48,6 +48,8 @@ These are separate repositories developed as unofficial adaptations. They are no
 - `main`: published stable game.
 - `feature/worlds-2.0`: proposed update, reviewed through a pull request.
 - `index.html`: standalone game.
+- [`tools/infinigen/`](tools/infinigen/README.md): single-asset Infinigen → OBJ → standalone WebGL2 prototype; not integrated into the game renderer.
+- [Open the Infinigen CANYON demo](https://fff3347.github.io/lowlight-worlds/infinigen-canyon.html): generated standalone viewer, 5.98 MB.
 
 Note: JavaScript syntax checks do not replace full visual, audio, controller and browser testing.
 
