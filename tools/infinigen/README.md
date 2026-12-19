@@ -4,6 +4,8 @@ Ce prototype valide une chaîne **génération Infinigen → export OBJ → view
 
 Il ne modifie pas `index.html`. Le moteur actuel utilise du ray marching et des champs de distance signés dans ses shaders ; il ne sait pas charger les maillages produits par Infinigen. La page générée est donc un **viewer de validation**, pas encore un nouveau monde jouable.
 
+**[Ouvrir le prototype dans le navigateur](https://fff3347.github.io/lowlight-worlds/infinigen-canyon.html)** — lien GitHub Pages actif après merge sur `main`.
+
 ![Rocher Infinigen pour CANYON, graine 7](../../docs/infinigen/canyon-boulder-seed-7.png)
 
 ## Résultat de référence
@@ -16,7 +18,7 @@ Il ne modifie pas `index.html`. Le moteur actuel utilise du ray marching et des 
 - Géométrie obtenue : 26 740 triangles ; OBJ d’environ 3 Mo.
 - Le rocher est isolé, sans sol ni objets parasites, avec une teinte ocre compatible avec CANYON.
 
-L’image ci-dessus est le rendu Blender généré pendant la validation. Les fichiers de travail OBJ/MTL/textures et les pages HTML générés ne sont pas versionnés.
+L’image ci-dessus est le rendu Blender généré pendant la validation. Les fichiers de travail OBJ/MTL/textures ne sont pas versionnés ; seule la page HTML de référence `infinigen-canyon.html` est publiée à la racine pour GitHub Pages.
 
 ### Contrôle dans le viewer WebGL
 

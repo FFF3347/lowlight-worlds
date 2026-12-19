@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Added an Infinigen single-rock prototype for CANYON, with OBJ conversion, a standalone WebGL2 viewer, tests and a generated preview. The game renderer is unchanged.
+- Added an Infinigen single-rock prototype for CANYON, with OBJ conversion, a standalone WebGL2 viewer, tests, generated previews and a published demo page. The game renderer is unchanged.
 
 ## 2.0.0 — 2026-11-29
 
