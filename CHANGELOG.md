@@ -4,6 +4,12 @@
 
 - Added an Infinigen single-rock prototype for CANYON, with OBJ conversion, a standalone WebGL2 viewer, tests, generated previews and a published demo page. The game renderer is unchanged.
 
+## 2.0.2 — 2026-12-25
+
+- Reduced steering sensitivity by 10% across touch, keyboard, pointer and gamepad controls.
+- Fixed silent audio on iOS by resuming the AudioContext on user engagement, adding the WebKit fallback and an unlock buffer.
+- Halved the motion blur, chromatic aberration and speed-line effects around the ship.
+
 ## 2.0.0 — 2026-11-29
 
 - Consolidated 13 selectable universes into LOWLIGHT – WORLDS.
