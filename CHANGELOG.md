@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.2.1 — 2026-12-26 (preview, stacked on PR #4 / 2.1.0 aplats sombres)
+
+- Constellations made recognizable after Fred's iPhone doubt (points only, no readable shapes): the 2.2.0 shapes were mirrored (x/z reflection in the RA/Dec conversion) and the celestial pole sat at the zenith, so figures were reversed and mostly overhead.
+- Fixed handedness of all 80 stars / 74 lines / 12 centres, and oriented the celestial sphere like the real sky over Pau (latitude 43.3°) on a 26 December evening: Grande Ourse north-east, Cassiopée north-west high, Orion south-east, Taureau near the zenith, Lion rising east-north-east; Scorpion and Croix du Sud below the horizon, as in reality. Angular scale stays real.
+- Lines are now clearly visible (valid smoothstep order, wider cyan core + halo, stronger output), constellation stars are brighter with a halo, and procedural background stars are dimmed (star^3) so the figures stand out.
+- Names are projected onto the sky in flight (small ✦ pills following each constellation centre, hidden below the horizon or off-screen); the static bottom legend that overlapped the joystick/boost is replaced by a compact top-centre orientation hint.
+- Large V2.2.1 · CONSTELLATIONS LISIBLES badge on the menu. Draft preview only: no merge without Fred's iPhone validation.
+
 ## 2.2.0 — 2026-12-26 (preview, stacked on PR #4 / 2.1.0 aplats sombres)
 
 - Real constellations in the sky of all 13 worlds: 12 constellations, 80 bright stars and 74 connecting lines placed from real J2000 right-ascension/declination coordinates (Grande Ourse, Cassiopée, Orion, Cygne, Lyre, Aigle, Taureau et Pléiades, Gémeaux, Lion, Pégase, Scorpion, Croix du Sud). Star brightness follows apparent magnitude; lines fade near the sun direction so bright/day worlds stay readable.
