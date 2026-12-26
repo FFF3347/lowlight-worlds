@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.2.0 — 2026-12-26 (preview, stacked on PR #4 / 2.1.0 aplats sombres)
+
+- Real constellations in the sky of all 13 worlds: 12 constellations, 80 bright stars and 74 connecting lines placed from real J2000 right-ascension/declination coordinates (Grande Ourse, Cassiopée, Orion, Cygne, Lyre, Aigle, Taureau et Pléiades, Gémeaux, Lion, Pégase, Scorpion, Croix du Sud). Star brightness follows apparent magnitude; lines fade near the sun direction so bright/day worlds stay readable.
+- Names listed in the menu footer and in an on-screen legend during flight (the raymarched shader has no text HUD, so labels are not projected onto the sky).
+- Implementation: unrolled GLSL injected through the existing orbitalWorldCode edits (no dynamic array indexing, Safari-safe), per-constellation bounding-cone early-out, zero extra texture fetches, about 11 KB added. DATA.base patch offsets untouched.
+- 2.1.0 dark aplats, 2.0.4 sharp ship, -10% sensitivity and iOS audio preserved.
+- Large V2.2.0 · CONSTELLATIONS badge on the menu.
+- Draft preview only: no merge without Fred's iPhone validation.
+
 ## 2.1.0 — 2026-12-26 (preview, based on main after PR #3 merge / 2.0.4)
 
 - Lot A visible: organic materials in dark flat aplats across all 13 worlds — bark striations on steep slopes, dark forest-floor soil with leaf-litter flecks on flat low ground, deep forest shadow patches, wet mud at low altitude, and posterized dark rock strata. Stylized procedural shading only: no photos, no external assets, no embedded engine (MapSynth-inspired principles only, MPL-2.0; nothing copied).
