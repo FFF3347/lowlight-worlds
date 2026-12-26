@@ -4,6 +4,13 @@
 
 - Added an Infinigen single-rock prototype for CANYON, with OBJ conversion, a standalone WebGL2 viewer, tests, generated previews and a published demo page. The game renderer is unchanged.
 
+## 2.0.4 — 2026-12-26
+
+- Ship pixels no longer use the 90% temporal history mix that smeared the ship; background reprojection kept at 75%.
+- Raised the internal render budget (1.3M to 1.9M pixels) and the adaptive quality floor (0.45 to 0.62) to reduce upscale blur.
+- Stronger final sharpening, lighter bloom and vignette.
+- Large visible V2.0.4 badge on the menu so the tested version is unmistakable.
+
 ## 2.0.3 — 2026-12-26
 
 - Removed the full-screen radial motion blur and chromatic aberration so the ship stays sharp.
