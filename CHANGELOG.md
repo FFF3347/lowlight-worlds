@@ -4,6 +4,11 @@
 
 - Added an Infinigen single-rock prototype for CANYON, with OBJ conversion, a standalone WebGL2 viewer, tests, generated previews and a published demo page. The game renderer is unchanged.
 
+## 2.0.3 — 2026-12-26
+
+- Removed the full-screen radial motion blur and chromatic aberration so the ship stays sharp.
+- Confined the remaining speed lines to the outer screen area, away from the ship.
+
 ## 2.0.2 — 2026-12-25
 
 - Reduced steering sensitivity by 10% across touch, keyboard, pointer and gamepad controls.
