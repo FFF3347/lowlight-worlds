@@ -1,29 +1,29 @@
 # Changelog
 
-## 2.2.1 — 2026-12-26 (preview, stacked on PR #4 / 2.1.0 aplats sombres)
+## 2.2.1 — 2026-12-26 (merged into `main`, PR #5 stacked on PR #4 / 2.1.0 aplats sombres)
 
 - Constellations made recognizable after Fred's iPhone doubt (points only, no readable shapes): the 2.2.0 shapes were mirrored (x/z reflection in the RA/Dec conversion) and the celestial pole sat at the zenith, so figures were reversed and mostly overhead.
 - Fixed handedness of all 80 stars / 74 lines / 12 centres, and oriented the celestial sphere like the real sky over Pau (latitude 43.3°) on a 26 December evening: Grande Ourse north-east, Cassiopée north-west high, Orion south-east, Taureau near the zenith, Lion rising east-north-east; Scorpion and Croix du Sud below the horizon, as in reality. Angular scale stays real.
 - Lines are now clearly visible (valid smoothstep order, wider cyan core + halo, stronger output), constellation stars are brighter with a halo, and procedural background stars are dimmed (star^3) so the figures stand out.
 - Names are projected onto the sky in flight (small ✦ pills following each constellation centre, hidden below the horizon or off-screen); the static bottom legend that overlapped the joystick/boost is replaced by a compact top-centre orientation hint.
-- Large V2.2.1 · CONSTELLATIONS LISIBLES badge on the menu. Draft preview only: no merge without Fred's iPhone validation.
+- Large V2.2.1 · CONSTELLATIONS LISIBLES badge on the menu.
+- Validated by Fred on iPhone and merged into `main` on 2026-12-26 (PR #5, after PR #4), together with the documentation update; published on GitHub Pages.
 
-## 2.2.0 — 2026-12-26 (preview, stacked on PR #4 / 2.1.0 aplats sombres)
+## 2.2.0 — 2026-12-26 (intermediate step, superseded the same day by 2.2.1; merged with PR #5)
 
 - Real constellations in the sky of all 13 worlds: 12 constellations, 80 bright stars and 74 connecting lines placed from real J2000 right-ascension/declination coordinates (Grande Ourse, Cassiopée, Orion, Cygne, Lyre, Aigle, Taureau et Pléiades, Gémeaux, Lion, Pégase, Scorpion, Croix du Sud). Star brightness follows apparent magnitude; lines fade near the sun direction so bright/day worlds stay readable.
 - Names listed in the menu footer and in an on-screen legend during flight (the raymarched shader has no text HUD, so labels are not projected onto the sky).
 - Implementation: unrolled GLSL injected through the existing orbitalWorldCode edits (no dynamic array indexing, Safari-safe), per-constellation bounding-cone early-out, zero extra texture fetches, about 11 KB added. DATA.base patch offsets untouched.
 - 2.1.0 dark aplats, 2.0.4 sharp ship, -10% sensitivity and iOS audio preserved.
-- Large V2.2.0 · CONSTELLATIONS badge on the menu.
-- Draft preview only: no merge without Fred's iPhone validation.
+- Large V2.2.0 · CONSTELLATIONS badge on the menu (replaced by the V2.2.1 badge).
 
-## 2.1.0 — 2026-12-26 (preview, based on main after PR #3 merge / 2.0.4)
+## 2.1.0 — 2026-12-26 (merged into `main`, PR #4, based on main after PR #3 merge / 2.0.4)
 
 - Lot A visible: organic materials in dark flat aplats across all 13 worlds — bark striations on steep slopes, dark forest-floor soil with leaf-litter flecks on flat low ground, deep forest shadow patches, wet mud at low altitude, and posterized dark rock strata. Stylized procedural shading only: no photos, no external assets, no embedded engine (MapSynth-inspired principles only, MPL-2.0; nothing copied).
 - Reuses the existing noise fields and masks: zero extra texture fetches, about 1.2 KB added.
 - Post-processing untouched: ship stays sharp (no temporal history on ship pixels), -10% steering sensitivity and iOS audio unlock from 2.0.4 preserved. Vignette/grain/visor-rain deferred.
-- Large green V2.1.0 · APLATS SOMBRES badge on the menu so the tested version is unmistakable.
-- Draft preview only: no merge without Fred's iPhone validation.
+- Large green V2.1.0 · APLATS SOMBRES badge on the menu so the tested version is unmistakable (superseded by the V2.2.1 badge).
+- Merged into `main` on 2026-12-26 (PR #4, before PR #5) on Fred's go-ahead for all of the evening's changes.
 
 ## Unreleased
 
