@@ -2,7 +2,15 @@
 
 A single-file, offline-playable WebGL browser game with **13 themed worlds** and procedural synthesizer audio.
 
-**[Play the game](https://fff3347.github.io/lowlight-worlds/)** (available after GitHub Pages is enabled and this version is merged into `main`).
+**Current version: 2.2.1 — constellations lisibles** (readable constellations), including the 2.1.0 dark aplats. See [CHANGELOG.md](CHANGELOG.md) for the full history.
+
+**[Play the game](https://fff3347.github.io/lowlight-worlds/)**
+
+## What's new in 2.2.1
+
+- **2.1.0 — Aplats sombres (dark flat aplats):** organic materials in dark flat tones across all 13 worlds — bark striations on steep slopes, dark forest-floor soil with leaf-litter flecks on flat low ground, deep forest shadow patches, wet mud at low altitude and posterized dark rock strata. Stylized procedural shading only (no photos, no external assets), reusing the existing noise fields: zero extra texture fetches.
+- **2.2.0 / 2.2.1 — Constellations lisibles:** 12 real constellations (Grande Ourse, Cassiopée, Orion, Cygne, Lyre, Aigle, Taureau et Pléiades, Gémeaux, Lion, Pégase, Scorpion, Croix du Sud), 80 bright stars and 74 connecting lines placed from real J2000 right-ascension/declination coordinates, with brightness following apparent magnitude. In 2.2.1 the figures were un-mirrored and the celestial sphere oriented like the real sky over Pau (latitude 43.3°) on a 26 December evening — Grande Ourse north-east, Cassiopée north-west high, Orion south-east, Taureau near the zenith, Lion rising east-north-east, Scorpion and Croix du Sud below the horizon — at real angular scale. Cyan lines (core + halo) and brighter haloed stars stand out against dimmed procedural background stars, and constellation names are projected onto the sky in flight (✦ pills following each centre, hidden below the horizon or off-screen), with a compact top-centre orientation hint.
+- The sharp ship, −10% steering sensitivity and iOS audio unlock from 2.0.4 are preserved; the menu shows a large **V2.2.1 · CONSTELLATIONS LISIBLES** badge.
 
 ## Worlds
 
@@ -45,8 +53,9 @@ These are separate repositories developed as unofficial adaptations. They are no
 
 ## Development
 
-- `main`: published stable game.
-- `feature/worlds-2.0`: proposed update, reviewed through a pull request.
+- `main`: published stable game (GitHub Pages), currently 2.2.1.
+- Feature branches are reviewed through pull requests and merged only after iPhone validation.
+- [CHANGELOG.md](CHANGELOG.md): version history (2.1.0 aplats sombres, 2.2.1 constellations lisibles, …).
 - `index.html`: standalone game.
 - [`tools/infinigen/`](tools/infinigen/README.md): single-asset Infinigen → OBJ → standalone WebGL2 prototype; not integrated into the game renderer.
 - [Open the Infinigen CANYON demo](https://fff3347.github.io/lowlight-worlds/infinigen-canyon.html): generated standalone viewer, 5.98 MB.
@@ -58,6 +67,8 @@ Note: JavaScript syntax checks do not replace full visual, audio, controller and
 # Français
 
 LOWLIGHT – WORLDS propose 13 univers et quatre modes de jeu dans un fichier HTML autonome, utilisable hors connexion.
+
+**Version actuelle : 2.2.1 — constellations lisibles.** Nouveautés du 26 décembre 2026 : aplats sombres 2.1.0 (écorce sur les pentes, sol de forêt sombre, boue humide en basse altitude, strates de roche posterisées, dans les 13 mondes, en ombrage procédural stylisé sans asset externe) et constellations réelles 2.2.1 (12 constellations, 80 étoiles, 74 lignes d'après les coordonnées RA/Dec J2000, orientées comme le vrai ciel de Pau un soir de 26 décembre, lignes cyan et noms projetés dans le ciel en vol). Détail dans [CHANGELOG.md](CHANGELOG.md).
 
 **Commandes :** flèches (pilotage), espace (boost), M (son), P (pause), F (plein écran), Échap (menu).
 
