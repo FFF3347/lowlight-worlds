@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.0 — 2026-12-26 (preview, based on main after PR #3 merge / 2.0.4)
+
+- Lot A visible: organic materials in dark flat aplats across all 13 worlds — bark striations on steep slopes, dark forest-floor soil with leaf-litter flecks on flat low ground, deep forest shadow patches, wet mud at low altitude, and posterized dark rock strata. Stylized procedural shading only: no photos, no external assets, no embedded engine (MapSynth-inspired principles only, MPL-2.0; nothing copied).
+- Reuses the existing noise fields and masks: zero extra texture fetches, about 1.2 KB added.
+- Post-processing untouched: ship stays sharp (no temporal history on ship pixels), -10% steering sensitivity and iOS audio unlock from 2.0.4 preserved. Vignette/grain/visor-rain deferred.
+- Large green V2.1.0 · APLATS SOMBRES badge on the menu so the tested version is unmistakable.
+- Draft preview only: no merge without Fred's iPhone validation.
+
 ## Unreleased
 
 - Added an Infinigen single-rock prototype for CANYON, with OBJ conversion, a standalone WebGL2 viewer, tests, generated previews and a published demo page. The game renderer is unchanged.
