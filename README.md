@@ -2,9 +2,13 @@
 
 A single-file, offline-playable WebGL browser game with **13 themed worlds** and procedural synthesizer audio.
 
-**Current version: 2.2.1 — constellations lisibles** (readable constellations), including the 2.1.0 dark aplats. See [CHANGELOG.md](CHANGELOG.md) for the full history.
+**Current version on `main`: 2.2.1 — constellations lisibles** (readable constellations), including the 2.1.0 dark aplats. **2.3.0 — matières organiques** (per-world organic material presets) is in a draft PR awaiting iPhone validation. See [CHANGELOG.md](CHANGELOG.md) for the full history.
 
 **[Play the game](https://fff3347.github.io/lowlight-worlds/)**
+
+## What's new in 2.3.0 (draft, not yet merged)
+
+- **2.3.0 — Matières organiques:** the 2.1.0 dark aplats become per-world presets — each of the 13 worlds has its own seed, bark/soil/mud/rock tints, strata bands and blend weight, blended over the world's own colour so its identity survives. Dark vein/root lines added. Procedural only, zero extra texture fetches; sharp ship and Pau-sky constellations untouched. Each menu card names its material; badge **V2.3.0 · MATIÈRES ORGANIQUES**.
 
 ## What's new in 2.2.1
 
@@ -53,9 +57,9 @@ These are separate repositories developed as unofficial adaptations. They are no
 
 ## Development
 
-- `main`: published stable game (GitHub Pages), currently 2.2.1.
+- `main`: published stable game (GitHub Pages), currently 2.2.1; 2.3.0 matières organiques in draft PR until iPhone validation.
 - Feature branches are reviewed through pull requests and merged only after iPhone validation.
-- [CHANGELOG.md](CHANGELOG.md): version history (2.1.0 aplats sombres, 2.2.1 constellations lisibles, …).
+- [CHANGELOG.md](CHANGELOG.md): version history (2.1.0 aplats sombres, 2.2.1 constellations lisibles, 2.3.0 matières organiques draft, …).
 - `index.html`: standalone game.
 - [`tools/infinigen/`](tools/infinigen/README.md): single-asset Infinigen → OBJ → standalone WebGL2 prototype; not integrated into the game renderer.
 - [Open the Infinigen CANYON demo](https://fff3347.github.io/lowlight-worlds/infinigen-canyon.html): generated standalone viewer, 5.98 MB.
@@ -68,7 +72,7 @@ Note: JavaScript syntax checks do not replace full visual, audio, controller and
 
 LOWLIGHT – WORLDS propose 13 univers et quatre modes de jeu dans un fichier HTML autonome, utilisable hors connexion.
 
-**Version actuelle : 2.2.1 — constellations lisibles.** Nouveautés du 26 décembre 2026 : aplats sombres 2.1.0 (écorce sur les pentes, sol de forêt sombre, boue humide en basse altitude, strates de roche posterisées, dans les 13 mondes, en ombrage procédural stylisé sans asset externe) et constellations réelles 2.2.1 (12 constellations, 80 étoiles, 74 lignes d'après les coordonnées RA/Dec J2000, orientées comme le vrai ciel de Pau un soir de 26 décembre, lignes cyan et noms projetés dans le ciel en vol). Détail dans [CHANGELOG.md](CHANGELOG.md).
+**Version actuelle sur `main` : 2.2.1 — constellations lisibles ; 2.3.0 matières organiques (un preset écorce/sol/boue/roche par monde, graine propre, identité de chaque monde préservée) en PR brouillon, en attente de validation iPhone.** Nouveautés du 26 décembre 2026 : aplats sombres 2.1.0 (écorce sur les pentes, sol de forêt sombre, boue humide en basse altitude, strates de roche posterisées, dans les 13 mondes, en ombrage procédural stylisé sans asset externe) et constellations réelles 2.2.1 (12 constellations, 80 étoiles, 74 lignes d'après les coordonnées RA/Dec J2000, orientées comme le vrai ciel de Pau un soir de 26 décembre, lignes cyan et noms projetés dans le ciel en vol). Détail dans [CHANGELOG.md](CHANGELOG.md).
 
 **Commandes :** flèches (pilotage), espace (boost), M (son), P (pause), F (plein écran), Échap (menu).
 

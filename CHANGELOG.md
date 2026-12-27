@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.3.0 — 2026-12-27 (draft PR, awaiting Fred's iPhone validation; not merged)
+
+- Lot E finition, idée Vivier MapSynth : organic materials are no longer one generic recipe for all 13 worlds. Each world now has its own preset — seed (pattern offset), bark / soil / mud / rock dark-aplat tints, strata band count, bark frequency, mud altitude and blend weight (Moon ash bark, Mars rust mud, Europa blue ice, Io sulfur, Titan methane mud, Pandora violet-teal, Canyon orange strata, …). The material is blended over the world's own colour instead of overwriting it, so each destination keeps its identity under the dark aplats.
+- New dark vein/root lines on slopes and soil, posterized grain kept; stylized procedural shading only, no photos, no external assets, nothing copied from MapSynth (principles only).
+- Performance budget unchanged: the GLSL reuses the already-computed noise fields (f, t, s) — zero extra texture fetches, same post-processing. Sharp ship (no temporal smear on ship pixels, 2.0.4) and readable Pau-sky constellations (2.2.1, unmirrored) untouched.
+- Menu: large V2.3.0 · MATIÈRES ORGANIQUES badge, and each world card names its material (« Matière : … ») so the preset is checkable before takeoff.
+
 ## 2.2.1 — 2026-12-26 (merged into `main`, PR #5 stacked on PR #4 / 2.1.0 aplats sombres)
 
 - Constellations made recognizable after Fred's iPhone doubt (points only, no readable shapes): the 2.2.0 shapes were mirrored (x/z reflection in the RA/Dec conversion) and the celestial pole sat at the zenith, so figures were reversed and mostly overhead.
