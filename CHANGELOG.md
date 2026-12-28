@@ -1,13 +1,19 @@
 # Changelog
 
-## 2.4.1 — 2026-12-28 (draft PR #7, awaiting Fred's validation en mobilité; not merged)
+## 2.4.1 — soutien PayPal (draft PR, awaiting Fred's validation en mobilité; not merged)
+
+- Discreet **♥ Soutenir via PayPal** link at the bottom of the pause menu's Sortie tab (below Reprendre / Recommencer / Retour aux mondes), with the note « Facultatif. Le jeu reste gratuit. » Opens https://www.paypal.com/qrcodes/managed/1e6bf19e-b7ea-45c5-89d6-62e0c1f92a93?utm_source=consweb_more in a new tab (`target="_blank"`, `rel="noopener noreferrer"`); the game stays paused behind it.
+- Reachable by touch, keyboard (visible focus ring) and gamepad navigation (focusables now include the link, A validates).
+- Badge V2.4.1 · ♥ SOUTIEN PAYPAL on the menu, V2.4.1 · ♥ SOUTIEN in the pause header, so the preview is unmistakable. No gameplay change.
+
+## 2.4.1 — 2026-12-28 (merged into `main`, PR #7)
 
 - Gamepad Start/Menu button (standard mapping index 9) opens and closes the full-screen pause menu in flight. Polled inside the game iframe where the pad is already read for steering, rising-edge only, so it works both flying and with the menu open; the parent UI is notified on open and on resume (resume notification added).
 - Full gamepad navigation of the pause menu: D-pad / left stick move focus (visible green focus ring), A validates, B resumes, LB/RB switch tabs (Monde / Contrôles / Réglages / Sortie), left/right adjusts sliders in Réglages.
 - Wording: « Tactile · En mobilité » and « plus fluide en mobilité » replace device-specific mentions, per Fred's rule for all productions.
 - Badge V2.4.1 · MENU PAUSE START MANETTE on the menu.
 
-## 2.4.0 — 2026-12-28 (draft PR, awaiting Fred's validation en mobilité; not merged)
+## 2.4.0 — 2026-12-28 (merged into `main` with PR #7)
 
 - Full-screen pause menu over the frozen scene (structure inspired by Shift Riot, original LOWLIGHT design/texts; nothing copied): dark translucent overlay with backdrop blur, tabs Monde / Contrôles / Réglages / Sortie, and a permanent bottom action bar with Reprendre highlighted, plus Recommencer and Mondes.
 - Monde tab: current world, material, flight mode, live session summary (score, gates, streak/best streak, flight time, oxygen, boost, state, record) and the constellation closest to the current view direction (Pau sky, unmirrored).
