@@ -2,11 +2,19 @@
 
 A single-file, offline-playable WebGL browser game with **13 themed worlds** and procedural synthesizer audio.
 
-**Current version on `main`: 2.2.1 — constellations lisibles** (readable constellations), including the 2.1.0 dark aplats. **2.3.0 — matières organiques** (per-world organic material presets) is in a draft PR awaiting iPhone validation. See [CHANGELOG.md](CHANGELOG.md) for the full history.
+**Current version on `main`: 2.3.0 — matières organiques** (per-world organic material presets), including readable constellations (2.2.1) and dark aplats (2.1.0). **2.4.1 — menu pause + gamepad Start** (full-screen pause menu, Start opens/closes, full gamepad navigation) is in a draft PR awaiting validation en mobilité. See [CHANGELOG.md](CHANGELOG.md) for the full history.
 
 **[Play the game](https://fff3347.github.io/lowlight-worlds/)**
 
-## What's new in 2.3.0 (draft, not yet merged)
+## What's new in 2.4.1 (draft, not yet merged)
+
+- **2.4.1 — Start manette:** the gamepad Start/Menu button opens and closes the pause menu in flight; D-pad/left stick navigate it, A validates, B resumes, LB/RB switch tabs, left/right adjusts sliders. Badge **V2.4.1 · MENU PAUSE START MANETTE**. Wording: « En mobilité » / « Tactile ».
+
+## What's new in 2.4.0 (draft, not yet merged)
+
+- **2.4.0 — Menu pause:** full-screen dark pause menu over the frozen scene — tabs Monde / Contrôles / Réglages / Sortie, permanent bottom actions with Reprendre highlighted, live session summary and constellation in view, and persisted settings (music, sound effects, steering sensitivity, image quality Auto/Fluidité/Beauté). Open with the gamepad Start button, the touch Ⅱ button, P or Escape; badge **V2.4.1 · MENU PAUSE START MANETTE**.
+
+## What's new in 2.3.0
 
 - **2.3.0 — Matières organiques:** the 2.1.0 dark aplats become per-world presets — each of the 13 worlds has its own seed, bark/soil/mud/rock tints, strata bands and blend weight, blended over the world's own colour so its identity survives. Dark vein/root lines added. Procedural only, zero extra texture fetches; sharp ship and Pau-sky constellations untouched. Each menu card names its material; badge **V2.3.0 · MATIÈRES ORGANIQUES**.
 
@@ -29,9 +37,8 @@ Child (Enfant), Normal, Expert, Free Exploration (Exploration libre).
 - Arrow keys: steer
 - Space: boost
 - M: mute/unmute music
-- P: pause
+- P, Escape or gamepad Start: pause menu (Monde / Contrôles / Réglages / Sortie); gamepad D-pad/stick + A/B + LB/RB navigate it
 - F: fullscreen
-- Escape: menu
 
 Open `index.html` directly in a modern browser. No dependencies or online resources are required.
 
@@ -57,8 +64,8 @@ These are separate repositories developed as unofficial adaptations. They are no
 
 ## Development
 
-- `main`: published stable game (GitHub Pages), currently 2.2.1; 2.3.0 matières organiques in draft PR until iPhone validation.
-- Feature branches are reviewed through pull requests and merged only after iPhone validation.
+- `main`: published stable game (GitHub Pages), currently 2.3.0; 2.4.1 menu pause + Start manette in draft PR until validation en mobilité.
+- Feature branches are reviewed through pull requests and merged only after validation en mobilité.
 - [CHANGELOG.md](CHANGELOG.md): version history (2.1.0 aplats sombres, 2.2.1 constellations lisibles, 2.3.0 matières organiques draft, …).
 - `index.html`: standalone game.
 - [`tools/infinigen/`](tools/infinigen/README.md): single-asset Infinigen → OBJ → standalone WebGL2 prototype; not integrated into the game renderer.
@@ -72,9 +79,9 @@ Note: JavaScript syntax checks do not replace full visual, audio, controller and
 
 LOWLIGHT – WORLDS propose 13 univers et quatre modes de jeu dans un fichier HTML autonome, utilisable hors connexion.
 
-**Version actuelle sur `main` : 2.2.1 — constellations lisibles ; 2.3.0 matières organiques (un preset écorce/sol/boue/roche par monde, graine propre, identité de chaque monde préservée) en PR brouillon, en attente de validation iPhone.** Nouveautés du 26 décembre 2026 : aplats sombres 2.1.0 (écorce sur les pentes, sol de forêt sombre, boue humide en basse altitude, strates de roche posterisées, dans les 13 mondes, en ombrage procédural stylisé sans asset externe) et constellations réelles 2.2.1 (12 constellations, 80 étoiles, 74 lignes d'après les coordonnées RA/Dec J2000, orientées comme le vrai ciel de Pau un soir de 26 décembre, lignes cyan et noms projetés dans le ciel en vol). Détail dans [CHANGELOG.md](CHANGELOG.md).
+**Version actuelle sur `main` : 2.2.1 — constellations lisibles ; 2.3.0 matières organiques (un preset écorce/sol/boue/roche par monde, graine propre, identité de chaque monde préservée) en PR brouillon, en attente de validation en mobilité.** Nouveautés du 26 décembre 2026 : aplats sombres 2.1.0 (écorce sur les pentes, sol de forêt sombre, boue humide en basse altitude, strates de roche posterisées, dans les 13 mondes, en ombrage procédural stylisé sans asset externe) et constellations réelles 2.2.1 (12 constellations, 80 étoiles, 74 lignes d'après les coordonnées RA/Dec J2000, orientées comme le vrai ciel de Pau un soir de 26 décembre, lignes cyan et noms projetés dans le ciel en vol). Détail dans [CHANGELOG.md](CHANGELOG.md).
 
-**Commandes :** flèches (pilotage), espace (boost), M (son), P (pause), F (plein écran), Échap (menu).
+**Commandes :** flèches (pilotage), espace (boost), M (son), P / Échap / Start manette (menu pause, navigation manette croix/stick, A/B, LB/RB), F (plein écran).
 
 Ce projet est une adaptation de [LOWLIGHT, créé par Kevin Ngo](https://github.com/kevintngo/lowlight), distribué sous licence MIT. Le fichier d'origine est conservé dans `original/index.html`.
 
