@@ -2,11 +2,15 @@
 
 A single-file, offline-playable WebGL browser game with **13 themed worlds** and procedural synthesizer audio.
 
-**Current version on `main`: 2.2.1 — constellations lisibles** (readable constellations), including the 2.1.0 dark aplats. **2.3.0 — matières organiques** (per-world organic material presets) is in a draft PR awaiting iPhone validation. See [CHANGELOG.md](CHANGELOG.md) for the full history.
+**Current version on `main`: 2.3.0 — matières organiques** (per-world organic material presets), including readable constellations (2.2.1) and dark aplats (2.1.0). **2.4.0 — menu pause** (full-screen pause menu) is in a draft PR awaiting iPhone validation. See [CHANGELOG.md](CHANGELOG.md) for the full history.
 
 **[Play the game](https://fff3347.github.io/lowlight-worlds/)**
 
-## What's new in 2.3.0 (draft, not yet merged)
+## What's new in 2.4.0 (draft, not yet merged)
+
+- **2.4.0 — Menu pause:** full-screen dark pause menu over the frozen scene — tabs Monde / Contrôles / Réglages / Sortie, permanent bottom actions with Reprendre highlighted, live session summary and constellation in view, and persisted settings (music, sound effects, steering sensitivity, image quality Auto/Fluidité/Beauté). Open with the touch Ⅱ button, P or Escape; badge **V2.4.0 · MENU PAUSE**.
+
+## What's new in 2.3.0
 
 - **2.3.0 — Matières organiques:** the 2.1.0 dark aplats become per-world presets — each of the 13 worlds has its own seed, bark/soil/mud/rock tints, strata bands and blend weight, blended over the world's own colour so its identity survives. Dark vein/root lines added. Procedural only, zero extra texture fetches; sharp ship and Pau-sky constellations untouched. Each menu card names its material; badge **V2.3.0 · MATIÈRES ORGANIQUES**.
 
@@ -29,9 +33,8 @@ Child (Enfant), Normal, Expert, Free Exploration (Exploration libre).
 - Arrow keys: steer
 - Space: boost
 - M: mute/unmute music
-- P: pause
+- P or Escape: pause menu (Monde / Contrôles / Réglages / Sortie)
 - F: fullscreen
-- Escape: menu
 
 Open `index.html` directly in a modern browser. No dependencies or online resources are required.
 
@@ -57,7 +60,7 @@ These are separate repositories developed as unofficial adaptations. They are no
 
 ## Development
 
-- `main`: published stable game (GitHub Pages), currently 2.2.1; 2.3.0 matières organiques in draft PR until iPhone validation.
+- `main`: published stable game (GitHub Pages), currently 2.3.0; 2.4.0 menu pause in draft PR until iPhone validation.
 - Feature branches are reviewed through pull requests and merged only after iPhone validation.
 - [CHANGELOG.md](CHANGELOG.md): version history (2.1.0 aplats sombres, 2.2.1 constellations lisibles, 2.3.0 matières organiques draft, …).
 - `index.html`: standalone game.

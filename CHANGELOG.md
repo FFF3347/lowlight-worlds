@@ -1,6 +1,14 @@
 # Changelog
 
-## 2.3.0 — 2026-12-27 (draft PR, awaiting Fred's iPhone validation; not merged)
+## 2.4.0 — 2026-12-28 (draft PR, awaiting Fred's iPhone validation; not merged)
+
+- Full-screen pause menu over the frozen scene (structure inspired by Shift Riot, original LOWLIGHT design/texts; nothing copied): dark translucent overlay with backdrop blur, tabs Monde / Contrôles / Réglages / Sortie, and a permanent bottom action bar with Reprendre highlighted, plus Recommencer and Mondes.
+- Monde tab: current world, material, flight mode, live session summary (score, gates, streak/best streak, flight time, oxygen, boost, state, record) and the constellation closest to the current view direction (Pau sky, unmirrored).
+- Réglages tab, applied live and persisted in localStorage: music volume (lunar/martian bus), sound-effects volume (engine wind/oscillator and gate/impact chimes), steering sensitivity 50–150 % (100 % = the validated 2.0.2 setting, touch/keyboard/pointer/gamepad) and image quality Auto / Fluidité / Beauté (internal pixel budget + adaptive factor).
+- Opening: touch Ⅱ button, P or Escape in game, or the Ⅱ Pause button; P/Escape or Reprendre resumes. The engine's existing pause flag freezes the scene (dt=0) and suspends audio; touch controls hide while paused. Escape no longer exits straight to the world menu — Sortie tab / Mondes button does.
+- Large V2.4.0 · MENU PAUSE badge on the menu. Sharp ship, organic materials and readable constellations untouched; zero extra texture fetches.
+
+## 2.3.0 — 2026-12-27 (merged into `main`, PR #6)
 
 - Lot E finition, idée Vivier MapSynth : organic materials are no longer one generic recipe for all 13 worlds. Each world now has its own preset — seed (pattern offset), bark / soil / mud / rock dark-aplat tints, strata band count, bark frequency, mud altitude and blend weight (Moon ash bark, Mars rust mud, Europa blue ice, Io sulfur, Titan methane mud, Pandora violet-teal, Canyon orange strata, …). The material is blended over the world's own colour instead of overwriting it, so each destination keeps its identity under the dark aplats.
 - New dark vein/root lines on slopes and soil, posterized grain kept; stylized procedural shading only, no photos, no external assets, nothing copied from MapSynth (principles only).
