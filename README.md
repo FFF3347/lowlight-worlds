@@ -2,15 +2,19 @@
 
 A single-file, offline-playable WebGL browser game with **13 themed worlds** and procedural synthesizer audio.
 
-**Current version on `main`: 2.3.0 — matières organiques** (per-world organic material presets), including readable constellations (2.2.1) and dark aplats (2.1.0). **2.4.1 — menu pause + gamepad Start** (full-screen pause menu, Start opens/closes, full gamepad navigation) is in a draft PR awaiting validation en mobilité. See [CHANGELOG.md](CHANGELOG.md) for the full history.
+**Current version on `main`: 2.4.1 — menu pause + gamepad Start** (full-screen pause menu, Start opens/closes, full gamepad navigation), including matières organiques (2.3.0), readable constellations (2.2.1) and dark aplats (2.1.0). A discreet optional **♥ Soutenir via PayPal** button (Pause > Sortie) is in a draft PR awaiting validation en mobilité. See [CHANGELOG.md](CHANGELOG.md) for the full history.
 
 **[Play the game](https://fff3347.github.io/lowlight-worlds/)**
 
-## What's new in 2.4.1 (draft, not yet merged)
+## Soutien PayPal (draft, not yet merged)
+
+- Discreet **♥ Soutenir via PayPal** link at the bottom of the pause menu's Sortie tab, opening in a new tab, with the note « Facultatif. Le jeu reste gratuit. » Badge **V2.4.1 · ♥ SOUTIEN PAYPAL**. Reachable by touch, keyboard and gamepad navigation (A validates).
+
+## What's new in 2.4.1
 
 - **2.4.1 — Start manette:** the gamepad Start/Menu button opens and closes the pause menu in flight; D-pad/left stick navigate it, A validates, B resumes, LB/RB switch tabs, left/right adjusts sliders. Badge **V2.4.1 · MENU PAUSE START MANETTE**. Wording: « En mobilité » / « Tactile ».
 
-## What's new in 2.4.0 (draft, not yet merged)
+## What's new in 2.4.0
 
 - **2.4.0 — Menu pause:** full-screen dark pause menu over the frozen scene — tabs Monde / Contrôles / Réglages / Sortie, permanent bottom actions with Reprendre highlighted, live session summary and constellation in view, and persisted settings (music, sound effects, steering sensitivity, image quality Auto/Fluidité/Beauté). Open with the gamepad Start button, the touch Ⅱ button, P or Escape; badge **V2.4.1 · MENU PAUSE START MANETTE**.
 
