@@ -2,21 +2,22 @@
 
 A single-file, offline-playable WebGL browser game with **13 themed worlds** and procedural synthesizer audio.
 
-**Current version on `main`: 2.4.1 — menu pause + gamepad Start** (full-screen pause menu, Start opens/closes, full gamepad navigation), including matières organiques (2.3.0), readable constellations (2.2.1) and dark aplats (2.1.0). A discreet optional **♥ Soutenir via PayPal** button (Pause > Sortie) is in a draft PR awaiting validation en mobilité. See [CHANGELOG.md](CHANGELOG.md) for the full history.
+**Current version on `main`: 2.4.1 — menu pause + gamepad Start + ♥ Soutenir via PayPal** (full-screen pause menu, Start opens/closes, full gamepad navigation, discreet optional PayPal support link in Pause > Sortie — « Facultatif. Le jeu reste gratuit. »), including matières organiques (2.3.0), readable constellations (2.2.1) and dark aplats (2.1.0). See [CHANGELOG.md](CHANGELOG.md) for the full history.
 
 **[Play the game](https://fff3347.github.io/lowlight-worlds/)**
 
-## Soutien PayPal (draft, not yet merged)
+## Soutien PayPal
 
 - Discreet **♥ Soutenir via PayPal** link at the bottom of the pause menu's Sortie tab, opening in a new tab, with the note « Facultatif. Le jeu reste gratuit. » Badge **V2.4.1 · ♥ SOUTIEN PAYPAL**. Reachable by touch, keyboard and gamepad navigation (A validates).
 
 ## What's new in 2.4.1
 
-- **2.4.1 — Start manette:** the gamepad Start/Menu button opens and closes the pause menu in flight; D-pad/left stick navigate it, A validates, B resumes, LB/RB switch tabs, left/right adjusts sliders. Badge **V2.4.1 · MENU PAUSE START MANETTE**. Wording: « En mobilité » / « Tactile ».
+- **2.4.1 — Start manette:** the gamepad Start/Menu button opens and closes the pause menu in flight; D-pad/left stick navigate it, A validates, B resumes, LB/RB switch tabs, left/right adjusts sliders. Wording: « En mobilité » / « Tactile ».
+- **2.4.1 — Soutien PayPal:** discreet optional **♥ Soutenir via PayPal** link (Pause > Sortie, new tab, game stays paused), reachable by touch, keyboard and gamepad. Badge **V2.4.1 · ♥ SOUTIEN PAYPAL**.
 
 ## What's new in 2.4.0
 
-- **2.4.0 — Menu pause:** full-screen dark pause menu over the frozen scene — tabs Monde / Contrôles / Réglages / Sortie, permanent bottom actions with Reprendre highlighted, live session summary and constellation in view, and persisted settings (music, sound effects, steering sensitivity, image quality Auto/Fluidité/Beauté). Open with the gamepad Start button, the touch Ⅱ button, P or Escape; badge **V2.4.1 · MENU PAUSE START MANETTE**.
+- **2.4.0 — Menu pause:** full-screen dark pause menu over the frozen scene — tabs Monde / Contrôles / Réglages / Sortie, permanent bottom actions with Reprendre highlighted, live session summary and constellation in view, and persisted settings (music, sound effects, steering sensitivity, image quality Auto/Fluidité/Beauté). Open with the gamepad Start button, the touch Ⅱ button, P or Escape; badge **V2.4.0 · MENU PAUSE** at release (superseded by the 2.4.1 badges).
 
 ## What's new in 2.3.0
 
@@ -68,9 +69,9 @@ These are separate repositories developed as unofficial adaptations. They are no
 
 ## Development
 
-- `main`: published stable game (GitHub Pages), currently 2.3.0; 2.4.1 menu pause + Start manette in draft PR until validation en mobilité.
-- Feature branches are reviewed through pull requests and merged only after validation en mobilité.
-- [CHANGELOG.md](CHANGELOG.md): version history (2.1.0 aplats sombres, 2.2.1 constellations lisibles, 2.3.0 matières organiques draft, …).
+- `main`: published stable game (GitHub Pages), currently 2.4.1 (menu pause, gamepad Start, ♥ Soutenir via PayPal).
+- Feature branches are reviewed through pull requests and merged only after validation en mobilité, then deleted once merged.
+- [CHANGELOG.md](CHANGELOG.md): version history (2.1.0 aplats sombres, 2.2.1 constellations lisibles, 2.3.0 matières organiques, 2.4.0 menu pause, 2.4.1 Start manette + soutien PayPal).
 - `index.html`: standalone game.
 - [`tools/infinigen/`](tools/infinigen/README.md): single-asset Infinigen → OBJ → standalone WebGL2 prototype; not integrated into the game renderer.
 - [Open the Infinigen CANYON demo](https://fff3347.github.io/lowlight-worlds/infinigen-canyon.html): generated standalone viewer, 5.98 MB.
@@ -83,7 +84,7 @@ Note: JavaScript syntax checks do not replace full visual, audio, controller and
 
 LOWLIGHT – WORLDS propose 13 univers et quatre modes de jeu dans un fichier HTML autonome, utilisable hors connexion.
 
-**Version actuelle sur `main` : 2.2.1 — constellations lisibles ; 2.3.0 matières organiques (un preset écorce/sol/boue/roche par monde, graine propre, identité de chaque monde préservée) en PR brouillon, en attente de validation en mobilité.** Nouveautés du 26 décembre 2026 : aplats sombres 2.1.0 (écorce sur les pentes, sol de forêt sombre, boue humide en basse altitude, strates de roche posterisées, dans les 13 mondes, en ombrage procédural stylisé sans asset externe) et constellations réelles 2.2.1 (12 constellations, 80 étoiles, 74 lignes d'après les coordonnées RA/Dec J2000, orientées comme le vrai ciel de Pau un soir de 26 décembre, lignes cyan et noms projetés dans le ciel en vol). Détail dans [CHANGELOG.md](CHANGELOG.md).
+**Version actuelle sur `main` : 2.4.1 — menu pause plein écran (Monde / Contrôles / Réglages / Sortie, scène figée), bouton Start manette et navigation manette complète, lien discret et facultatif ♥ Soutenir via PayPal (Pause > Sortie, « Facultatif. Le jeu reste gratuit. »).** S'y ajoutent les matières organiques 2.3.0 (un preset écorce/sol/boue/roche par monde, graine propre, identité de chaque monde préservée), les aplats sombres 2.1.0 (écorce sur les pentes, sol de forêt sombre, boue humide en basse altitude, strates de roche posterisées, dans les 13 mondes, en ombrage procédural stylisé sans asset externe) et les constellations réelles 2.2.1 (12 constellations, 80 étoiles, 74 lignes d'après les coordonnées RA/Dec J2000, orientées comme le vrai ciel de Pau un soir de 26 décembre, lignes cyan et noms projetés dans le ciel en vol). Détail dans [CHANGELOG.md](CHANGELOG.md).
 
 **Commandes :** flèches (pilotage), espace (boost), M (son), P / Échap / Start manette (menu pause, navigation manette croix/stick, A/B, LB/RB), F (plein écran).
 
