@@ -1,6 +1,13 @@
 # Changelog
 
-## 2.4.0 — 2026-12-28 (draft PR, awaiting Fred's iPhone validation; not merged)
+## 2.4.1 — 2026-12-28 (draft PR #7, awaiting Fred's validation en mobilité; not merged)
+
+- Gamepad Start/Menu button (standard mapping index 9) opens and closes the full-screen pause menu in flight. Polled inside the game iframe where the pad is already read for steering, rising-edge only, so it works both flying and with the menu open; the parent UI is notified on open and on resume (resume notification added).
+- Full gamepad navigation of the pause menu: D-pad / left stick move focus (visible green focus ring), A validates, B resumes, LB/RB switch tabs (Monde / Contrôles / Réglages / Sortie), left/right adjusts sliders in Réglages.
+- Wording: « Tactile · En mobilité » and « plus fluide en mobilité » replace device-specific mentions, per Fred's rule for all productions.
+- Badge V2.4.1 · MENU PAUSE START MANETTE on the menu.
+
+## 2.4.0 — 2026-12-28 (draft PR, awaiting Fred's validation en mobilité; not merged)
 
 - Full-screen pause menu over the frozen scene (structure inspired by Shift Riot, original LOWLIGHT design/texts; nothing copied): dark translucent overlay with backdrop blur, tabs Monde / Contrôles / Réglages / Sortie, and a permanent bottom action bar with Reprendre highlighted, plus Recommencer and Mondes.
 - Monde tab: current world, material, flight mode, live session summary (score, gates, streak/best streak, flight time, oxygen, boost, state, record) and the constellation closest to the current view direction (Pau sky, unmirrored).
@@ -17,12 +24,12 @@
 
 ## 2.2.1 — 2026-12-26 (merged into `main`, PR #5 stacked on PR #4 / 2.1.0 aplats sombres)
 
-- Constellations made recognizable after Fred's iPhone doubt (points only, no readable shapes): the 2.2.0 shapes were mirrored (x/z reflection in the RA/Dec conversion) and the celestial pole sat at the zenith, so figures were reversed and mostly overhead.
+- Constellations made recognizable after Fred's doubt en mobilité (points only, no readable shapes): the 2.2.0 shapes were mirrored (x/z reflection in the RA/Dec conversion) and the celestial pole sat at the zenith, so figures were reversed and mostly overhead.
 - Fixed handedness of all 80 stars / 74 lines / 12 centres, and oriented the celestial sphere like the real sky over Pau (latitude 43.3°) on a 26 December evening: Grande Ourse north-east, Cassiopée north-west high, Orion south-east, Taureau near the zenith, Lion rising east-north-east; Scorpion and Croix du Sud below the horizon, as in reality. Angular scale stays real.
 - Lines are now clearly visible (valid smoothstep order, wider cyan core + halo, stronger output), constellation stars are brighter with a halo, and procedural background stars are dimmed (star^3) so the figures stand out.
 - Names are projected onto the sky in flight (small ✦ pills following each constellation centre, hidden below the horizon or off-screen); the static bottom legend that overlapped the joystick/boost is replaced by a compact top-centre orientation hint.
 - Large V2.2.1 · CONSTELLATIONS LISIBLES badge on the menu.
-- Validated by Fred on iPhone and merged into `main` on 2026-12-26 (PR #5, after PR #4), together with the documentation update; published on GitHub Pages.
+- Validated by Fred en mobilité and merged into `main` on 2026-12-26 (PR #5, after PR #4), together with the documentation update; published on GitHub Pages.
 
 ## 2.2.0 — 2026-12-26 (intermediate step, superseded the same day by 2.2.1; merged with PR #5)
 
